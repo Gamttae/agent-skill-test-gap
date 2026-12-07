@@ -1,6 +1,6 @@
 ---
 name: test-gap
-description: Find the code your tests never touch: parse the source with AST, list every function and method, and report the ones no test references, ranked public-first and by branch count. Works in Claude Code, Codex, and Gemini CLI as a skill, and in ChatGPT or Gemini chat as a pasted playbook. Use when a suite is green but you suspect it is thin, before a release, or when deciding what test to write next.
+description: "Find the code your tests never touch: parse the source with AST, list every function and method, and report the ones no test references, ranked public-first and by branch count. Works in Claude Code, Codex, and Gemini CLI as a skill, and in ChatGPT or Gemini chat as a pasted playbook. Use when a suite is green but you suspect it is thin, before a release, or when deciding what test to write next."
 ---
 
 # Test gap audit
